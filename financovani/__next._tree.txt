@@ -1,0 +1,2 @@
+:HL["/propozice-propozice-bgs-servisni-v2-next/_next/static/chunks/0j32r.8udvcrl.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"financovani","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"RrbI7b-t3q8r9VE_pgwN9"}

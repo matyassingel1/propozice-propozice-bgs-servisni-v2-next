@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[73594,["/propozice-propozice-bgs-servisni-v2-next/_next/static/chunks/0vdjkcwy-nj-9.js","/propozice-propozice-bgs-servisni-v2-next/_next/static/chunks/0petqto98quk_.js"],"ViewportBoundary"]
+3:I[73594,["/propozice-propozice-bgs-servisni-v2-next/_next/static/chunks/0vdjkcwy-nj-9.js","/propozice-propozice-bgs-servisni-v2-next/_next/static/chunks/0petqto98quk_.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BGS Servisní s.r.o. — Bioplynové stanice a kogenerační jednotky · od 2007"}],["$","meta","1",{"name":"description","content":"Přední dodavatel bioplynových stanic, kogeneračních jednotek na bioplyn a zemní plyn, kejdové technologie, teplovodů. Patentovaná řešení, 30+ stanic v ČR a Polsku."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RrbI7b-t3q8r9VE_pgwN9"}
